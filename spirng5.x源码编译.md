@@ -13,7 +13,7 @@ spring5.x
 
 ## 二、IDEA设置
 
-![1586855039259](C:\Users\zhaoguangfu\AppData\Roaming\Typora\typora-user-images\1586855039259.png)
+
 
 ## 三、源码编译
 
